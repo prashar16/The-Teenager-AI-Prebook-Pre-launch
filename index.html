@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>The Teenager's AI Playbook | Coming Soon</title>
+  <meta name="description" content="A book by a teen, for teens, on using AI to learn, build, create and grow. Coming soon. Follow the WhatsApp Channel to join the waitlist.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Teenager's AI Playbook | Coming Soon">
+  <meta property="og:description" content="A book by a teen, for teens, on using AI to learn, build, create and grow. Coming soon. Follow the WhatsApp Channel to join the waitlist.">
+  <meta property="og:image" content="/assets/og-image.jpg">
+  <meta property="og:image:alt" content="The Teenager's AI Playbook by Lakshya Prashar - Coming Soon">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Teenager's AI Playbook | Coming Soon">
+  <meta name="twitter:description" content="A book by a teen, for teens, on using AI to learn, build, create and grow. Coming soon. Follow the WhatsApp Channel to join the waitlist.">
+  <meta name="twitter:image" content="/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="The Teenager's AI Playbook by Lakshya Prashar - Coming Soon">
+
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- 1. STICKY NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-wordmark">
+        <span class="brand-sticker" aria-hidden="true">✦</span>
+        <span class="brand-text">The Teenager's AI Playbook</span>
+      </a>
+
+      <a
+        href="https://whatsapp.com/channel/0029Vb9begSBFLgRgBs3JA2M"
+        target="_blank"
+        rel="noopener"
+        class="cta-btn cta-btn--nav magnetic-btn"
+      >
+        <span class="cta-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" focusable="false">
+            <path d="M12.04 2C6.51 2 2 6.46 2 11.95c0 1.97.58 3.88 1.67 5.51L2.54 22l4.66-1.21a10.07 10.07 0 0 0 4.84 1.24c5.53 0 10.04-4.46 10.04-9.95C22.08 6.46 17.57 2 12.04 2Zm5.83 14.08c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.64 2.02 1.13 1 2.08 1.31 2.38 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.35.07.13.07.75-.18 1.45Z"/>
+          </svg>
+        </span>
+        <span class="cta-copy">
+          <span class="cta-label">Follow on WhatsApp</span>
+          <span class="cta-sub">Join the pre-order waitlist</span>
+        </span>
+      </a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- 2. HERO -->
+    <section id="hero" class="hero">
+      <div class="video-bg-wrap" aria-hidden="true">
+        <div class="video-fallback video-fallback--hero"></div>
+        <img
+          src="/assets/video/hero-poster.jpg"
+          alt=""
+          class="hero-poster-bg"
+          aria-hidden="true"
+        >
+        <video
+          class="bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="/assets/video/hero-poster.jpg"
+        >
+          <source src="/assets/video/hero-loop.mp4" type="video/mp4">
+        </video>
+        <div class="video-scrim video-scrim--hero"></div>
+      </div>
+
+      <canvas id="hero-sparks" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Floating sticker shapes -->
+      <div class="sticker-layer" aria-hidden="true">
+        <div class="sticker sticker--bubble" data-depth="18">
+          <svg viewBox="0 0 64 56" width="54" height="48" fill="none" focusable="false">
+            <path d="M10 6h44a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H25l-11 9v-9h-4a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6Z" fill="#FF3D8B" stroke="#000000" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="22" cy="25" r="3.5" fill="#000000"/>
+            <circle cx="33" cy="25" r="3.5" fill="#000000"/>
+            <circle cx="44" cy="25" r="3.5" fill="#000000"/>
+          </svg>
+        </div>
+
+        <div class="sticker sticker--spark" data-depth="26">
+          <svg viewBox="0 0 48 48" width="44" height="44" fill="none" focusable="false">
+            <path d="M24 2L29.5 18.5L46 24L29.5 29.5L24 46L18.5 29.5L2 24L18.5 18.5L24 2Z" fill="#FFE14D" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <div class="sticker sticker--star" data-depth="14">
+          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" focusable="false">
+            <path d="M24 3l5.8 12.2 13.4 1.8-9.8 9.3 2.5 13.3L24 33.1l-11.9 6.5 2.5-13.3-9.8-9.3 13.4-1.8L24 3Z" fill="#3DF0FF" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <div class="sticker sticker--bulb" data-depth="22">
+          <svg viewBox="0 0 52 60" width="44" height="50" fill="none" focusable="false">
+            <path d="M26 6c-9.4 0-17 7.4-17 16.6 0 6 3.2 11.2 8 14.1V43h18v-6.3c4.8-2.9 8-8.1 8-14.1C43 13.4 35.4 6 26 6Z" fill="#FFE14D" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+            <rect x="18" y="45" width="16" height="5" rx="2" fill="#FFFFFF" stroke="#000000" stroke-width="3"/>
+            <rect x="20" y="51" width="12" height="5" rx="2" fill="#FFFFFF" stroke="#000000" stroke-width="3"/>
+            <path d="M21 23l5-6-1 6h5l-5 7 1-7h-5Z" fill="#000000"/>
+          </svg>
+        </div>
+
+        <div class="sticker sticker--cursor" data-depth="30">
+          <svg viewBox="0 0 40 46" width="38" height="44" fill="none" focusable="false">
+            <path d="M5 4l29 19-12 3.4 6.4 12.8-5.4 2.8-6.4-12.8L7 37 5 4Z" fill="#7B4DFF" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <div class="sticker sticker--chip" data-depth="20">
+          <span class="chip-pill">AI</span>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              COMING SOON
+            </span>
+            <span class="author-pill">Written by a teen, for teens</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-headline" aria-label="The Teenager's AI Playbook">
+            The Teenager's AI Playbook
+          </h1>
+
+          <p class="hero-subtitle">
+            How to Use AI in Your Daily Life to Learn, Build, Create, and Grow as a Teen
+          </p>
+
+          <p class="hero-byline">
+            By <strong>Lakshya Prashar</strong>, a Class 9 student from Bihar, India.
+          </p>
+
+          <p class="hero-hook">
+            AI is not here to replace your curiosity, creativity, or intelligence. It's here to take them further.
+          </p>
+
+          <div class="hero-cta-block">
+            <a
+              href="https://whatsapp.com/channel/0029Vb9begSBFLgRgBs3JA2M"
+              target="_blank"
+              rel="noopener"
+              class="cta-btn cta-btn--hero magnetic-btn"
+            >
+              <span class="cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" focusable="false">
+                  <path d="M12.04 2C6.51 2 2 6.46 2 11.95c0 1.97.58 3.88 1.67 5.51L2.54 22l4.66-1.21a10.07 10.07 0 0 0 4.84 1.24c5.53 0 10.04-4.46 10.04-9.95C22.08 6.46 17.57 2 12.04 2Zm5.83 14.08c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.64 2.02 1.13 1 2.08 1.31 2.38 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.35.07.13.07.75-.18 1.45Z"/>
+                </svg>
+              </span>
+              <span class="cta-copy">
+                <span class="cta-label">Follow on WhatsApp</span>
+                <span class="cta-sub">Join the pre-order waitlist</span>
+              </span>
+            </a>
+            <p class="hero-note">
+              Follow the channel. Get the free sample, updates and shout-outs first.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prompt Typing Widget -->
+        <aside class="hero-lab" aria-label="Sample AI prompts from the playbook">
+          <div class="lab-tape" aria-hidden="true"></div>
+          <div class="lab-card">
+            <div class="lab-topbar">
+              <div class="lab-dots" aria-hidden="true">
+                <span class="dot dot--pink"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--cyan"></span>
+              </div>
+              <span class="lab-tag">PROMPT LAB // SAMPLE</span>
+            </div>
+
+            <div class="lab-screen">
+              <p class="lab-prompt-label">YOU TYPE:</p>
+              <p class="lab-prompt-text">
+                <span id="typing-prompt">Explain how a cricket ball swings, as if I'm 14...</span><span class="typing-cursor" aria-hidden="true">|</span>
+              </p>
+              <p class="lab-tip" id="typing-tip">
+                <span class="lab-tip-badge">TIP</span>
+                <span id="typing-tip-text">Give AI your age or level so it skips textbook jargon.</span>
+              </p>
+            </div>
+
+            <div class="lab-footer">
+              <div class="lab-chips">
+                <span class="lab-chip lab-chip--cyan">NO CODING NEEDED</span>
+                <span class="lab-chip lab-chip--pink">FREE TOOLS WORK</span>
+              </div>
+              <button type="button" class="lab-next-btn" id="next-prompt-btn">
+                Next prompt →
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. MARQUEE TICKER -->
+    <div class="marquee-band" aria-label="Book highlights">
+      <div class="marquee-track">
+        <span class="marquee-group">
+          <span>COMING SOON</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>BY A TEEN, FOR TEENS</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>LEARN · BUILD · CREATE · GROW</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>NO CODING NEEDED</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+        </span>
+        <span class="marquee-group" aria-hidden="true">
+          <span>COMING SOON</span>
+          <span class="marquee-sep">✦</span>
+          <span>BY A TEEN, FOR TEENS</span>
+          <span class="marquee-sep">✦</span>
+          <span>LEARN · BUILD · CREATE · GROW</span>
+          <span class="marquee-sep">✦</span>
+          <span>NO CODING NEEDED</span>
+          <span class="marquee-sep">✦</span>
+        </span>
+        <span class="marquee-group" aria-hidden="true">
+          <span>COMING SOON</span>
+          <span class="marquee-sep">✦</span>
+          <span>BY A TEEN, FOR TEENS</span>
+          <span class="marquee-sep">✦</span>
+          <span>LEARN · BUILD · CREATE · GROW</span>
+          <span class="marquee-sep">✦</span>
+          <span>NO CODING NEEDED</span>
+          <span class="marquee-sep">✦</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- 4. WHAT'S INSIDE -->
+    <section id="whats-inside" class="section section-inside reveal">
+      <div class="video-bg-wrap" aria-hidden="true">
+        <div class="video-fallback video-fallback--inside"></div>
+        <video
+          class="bg-video lazy-video"
+          muted
+          loop
+          playsinline
+          preload="none"
+        >
+          <source src="/assets/video/inside-loop.mp4" type="video/mp4">
+        </video>
+        <div class="video-scrim video-scrim--section"></div>
+      </div>
+
+      <div class="container section-content">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--cyan">5 PARTS // FULL ROADMAP</span>
+          <h2 class="section-title">What's inside</h2>
+        </div>
+
+        <div class="parts-grid">
+          <article class="part-card part-card--yellow">
+            <div class="part-head">
+              <span class="part-num">PART I</span>
+              <span class="part-badge">8 chapters</span>
+            </div>
+            <div class="part-title-row">
+              <span class="part-icon part-icon--yellow" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="22" height="22" fill="none" focusable="false">
+                  <path d="M14 2l2.8 7.6L24 12.5l-7.2 2.9L14 23l-2.8-7.6L4 12.5l7.2-2.9L14 2Z" fill="#000000"/>
+                </svg>
+              </span>
+              <h3 class="part-title">Understanding AI</h3>
+            </div>
+            <p class="part-desc">
+              What AI really is, how to talk to it, how to prompt, whether you can trust it, and using it responsibly (8 chapters).
+            </p>
+          </article>
+
+          <article class="part-card part-card--cyan">
+            <div class="part-head">
+              <span class="part-num">PART II</span>
+              <span class="part-badge">7 tools compared</span>
+            </div>
+            <div class="part-title-row">
+              <span class="part-icon part-icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="22" height="22" fill="none" focusable="false">
+                  <circle cx="14" cy="14" r="10" stroke="#000000" stroke-width="2.5"/>
+                  <path d="M17.5 10.5l-2 5-5 2 2-5 5-2Z" fill="#000000"/>
+                </svg>
+              </span>
+              <h3 class="part-title">The AI Platform Field Guide</h3>
+            </div>
+            <p class="part-desc">
+              ChatGPT, Gemini, Meta AI, Claude, Google Flow, Hugging Face and Manus compared, including age rules.
+            </p>
+          </article>
+
+          <article class="part-card part-card--pink">
+            <div class="part-head">
+              <span class="part-num">PART III</span>
+              <span class="part-badge">Everyday edge</span>
+            </div>
+            <div class="part-title-row">
+              <span class="part-icon part-icon--pink" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="22" height="22" fill="none" focusable="false">
+                  <path d="M15.5 3L6 16h7l-1.5 9L22 12h-7l.5-9Z" fill="#000000"/>
+                </svg>
+              </span>
+              <h3 class="part-title">AI in Your Daily Life</h3>
+            </div>
+            <p class="part-desc">
+              Learning, research, writing, creativity, productivity.
+            </p>
+          </article>
+
+          <article class="part-card part-card--purple">
+            <div class="part-head">
+              <span class="part-num">PART IV</span>
+              <span class="part-badge">Real builds</span>
+            </div>
+            <div class="part-title-row">
+              <span class="part-icon part-icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="22" height="22" fill="none" focusable="false">
+                  <path d="M14 4c4.5 2 7 6.5 7 12l-7 4-7-4c0-5.5 2.5-10 7-12Z" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+                  <circle cx="14" cy="12" r="2.2" fill="#FFFFFF"/>
+                </svg>
+              </span>
+              <h3 class="part-title">From Zero to Go</h3>
+            </div>
+            <p class="part-desc">
+              Build a real project with AI, with the real case studies <strong>TACTIX</strong> (a school sports platform) and <strong>BlessBoard</strong> (a live blessing wall for a school cricket match).
+            </p>
+          </article>
+
+          <article class="part-card part-card--yellow part-card--wide">
+            <div class="part-head">
+              <span class="part-num">PART V</span>
+              <span class="part-badge">Level up</span>
+            </div>
+            <div class="part-title-row">
+              <span class="part-icon part-icon--yellow" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="22" height="22" fill="none" focusable="false">
+                  <path d="M4 20l2.5-10 5.5 4 2-6 2 6 5.5-4L24 20H4Z" fill="#000000"/>
+                </svg>
+              </span>
+              <h3 class="part-title">Becoming Independent</h3>
+            </div>
+            <p class="part-desc">
+              Choosing tools, your future, "The Secrets No One Tells You", and the beginning, not the end.
+            </p>
+          </article>
+        </div>
+
+        <div class="proof-strip">
+          <p class="proof-strip-text">
+            37 chapters · prompt labs · 'When AI gets it wrong' boxes · a prompt library · a glossary
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WHO IT'S FOR -->
+    <section id="who-its-for" class="section section-audience reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--pink">MADE FOR YOU IF...</span>
+          <h2 class="section-title">Who it's for</h2>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-tile audience-tile--yellow">
+            <span class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="32" height="32" fill="none" focusable="false">
+                <circle cx="18" cy="18" r="15" fill="#FFE14D" stroke="#000000" stroke-width="2.5"/>
+                <path d="M18 10v8l5 4" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <p class="tile-text">Teens who've heard about AI but barely used it</p>
+          </article>
+
+          <article class="audience-tile audience-tile--cyan">
+            <span class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="32" height="32" fill="none" focusable="false">
+                <rect x="4" y="6" width="28" height="24" rx="5" fill="#3DF0FF" stroke="#000000" stroke-width="2.5"/>
+                <path d="M11 18l5 5 9-10" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <p class="tile-text">Students who want to learn faster without cheating themselves</p>
+          </article>
+
+          <article class="audience-tile audience-tile--pink">
+            <span class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="32" height="32" fill="none" focusable="false">
+                <path d="M18 3l4 10 11 1.5-8 7.5 2 11-9-5-9 5 2-11-8-7.5 11-1.5L18 3Z" fill="#FF3D8B" stroke="#000000" stroke-width="2.5" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <p class="tile-text">Builders, designers, writers and creators</p>
+          </article>
+
+          <article class="audience-tile audience-tile--purple">
+            <span class="tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="32" height="32" fill="none" focusable="false">
+                <path d="M7 9h22a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H15l-7 5v-5H7a3 3 0 0 1-3-3V12a3 3 0 0 1 3-3Z" fill="#7B4DFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M13 18h10" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <p class="tile-text">Anyone who's used a chatbot and wants better results</p>
+          </article>
+        </div>
+
+        <div class="audience-note">
+          <p>
+            No coding needed. No expensive tools needed. Most exercises work with free versions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOW THE WAITLIST WORKS -->
+    <section id="waitlist" class="section section-waitlist reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--yellow">ZERO FRICTION // PRE-ORDER WAITLIST</span>
+          <h2 class="section-title">How the waitlist works</h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card step-card--1">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div class="step-body">
+              <span class="step-tag">STEP ONE</span>
+              <p class="step-text">Follow the WhatsApp Channel.</p>
+            </div>
+          </li>
+
+          <li class="step-card step-card--2">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div class="step-body">
+              <span class="step-tag">STEP TWO</span>
+              <p class="step-text">Get updates, behind-the-scenes and AI tips (announcements only, only the author posts).</p>
+            </div>
+          </li>
+
+          <li class="step-card step-card--3">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div class="step-body">
+              <span class="step-tag">STEP THREE</span>
+              <p class="step-text">Get the free sample after the final draft.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="mid-cta-panel">
+          <p class="mid-cta-kicker">Ready to be first in line?</p>
+          <a
+            href="https://whatsapp.com/channel/0029Vb9begSBFLgRgBs3JA2M"
+            target="_blank"
+            rel="noopener"
+            class="cta-btn cta-btn--large magnetic-btn"
+          >
+            <span class="cta-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" focusable="false">
+                <path d="M12.04 2C6.51 2 2 6.46 2 11.95c0 1.97.58 3.88 1.67 5.51L2.54 22l4.66-1.21a10.07 10.07 0 0 0 4.84 1.24c5.53 0 10.04-4.46 10.04-9.95C22.08 6.46 17.57 2 12.04 2Zm5.83 14.08c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.64 2.02 1.13 1 2.08 1.31 2.38 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.35.07.13.07.75-.18 1.45Z"/>
+              </svg>
+            </span>
+            <span class="cta-copy">
+              <span class="cta-label">Follow on WhatsApp</span>
+              <span class="cta-sub">Join the pre-order waitlist</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SNEAK PEEK -->
+    <section id="sneak-peek" class="section section-sneak reveal">
+      <div class="container">
+        <div class="mystery-panel">
+          <div class="section-header section-header--center">
+            <span class="eyebrow eyebrow--purple-badge">MYSTERY DROP // EARLY LOOK</span>
+            <h2 class="section-title">Sneak peek</h2>
+          </div>
+
+          <div class="sneak-grid">
+            <!-- Blurred cover slot -->
+            <div class="cover-stage">
+              <div class="cover-frame">
+                <div class="cover-placeholder" aria-hidden="false">
+                  <div class="cover-blur-blobs" aria-hidden="true"></div>
+                  <span class="cover-question" aria-hidden="true">?</span>
+                  <span class="cover-placeholder-text">Cover reveal coming soon</span>
+                </div>
+                <img
+                  src="/assets/cover-blurred.jpg"
+                  alt="Blurred teaser preview of The Teenager's AI Playbook"
+                  class="cover-img"
+                  loading="lazy"
+                  width="420"
+                  height="560"
+                >
+                <div class="cover-overlay-badge" aria-hidden="true">
+                  <span class="cover-question">?</span>
+                  <span class="cover-overlay-pill">COMING SOON</span>
+                </div>
+                <span class="frame-sticker frame-sticker--pink">TOP SECRET</span>
+              </div>
+            </div>
+
+            <!-- Tilted phone / sticker video teaser frame -->
+            <div class="phone-stage">
+              <div class="phone-frame">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <div class="phone-fallback">
+                    <span class="phone-play-ring" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="24" height="24" fill="#000000" focusable="false">
+                        <path d="M8 5v14l11-7-11-7Z"/>
+                      </svg>
+                    </span>
+                    <span class="phone-pill">COMING SOON</span>
+                    <span class="phone-teaser-title">Teaser Reel</span>
+                    <span class="phone-teaser-sub">Drop arriving in the WhatsApp Channel</span>
+                  </div>
+                  <video
+                    class="teaser-video lazy-video"
+                    muted
+                    loop
+                    playsinline
+                    preload="none"
+                    aria-label="Teaser video preview for The Teenager's AI Playbook"
+                  >
+                    <source src="/assets/video/cover-teaser.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <span class="frame-sticker frame-sticker--cyan">TEASER</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="sneak-caption">
+            Cover reveal soon. Follow the channel to see it first.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. A NOTE FROM THE AUTHOR -->
+    <section id="author-note" class="section section-author reveal">
+      <div class="container container--narrow">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--pink">REAL TALK // CLASS 9 · BIHAR, INDIA</span>
+          <h2 class="section-title">A note from the author</h2>
+        </div>
+
+        <article class="author-card">
+          <div class="author-card-tape" aria-hidden="true">FROM LAKSHYA</div>
+          <blockquote class="author-quote">
+            <p>
+              Thank you for being here this early. I'm a student who got curious about AI, experimented a lot, and failed in some pretty embarrassing ways before things clicked. This book is everything I wish someone had told me at the start. Every follow, every share, every message means more to me than you know. I can't wait to share it with you. Thank you for believing in a teen with a big idea. – Lakshya
+            </p>
+          </blockquote>
+          <footer class="author-meta">
+            <span class="author-badge">Lakshya Prashar</span>
+            <span class="author-role">Class 9 student from Bihar, India · Written by a teen, for teens</span>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. QUESTIONS (FAQ ACCORDION) -->
+    <section id="faq" class="section section-faq reveal">
+      <div class="container container--narrow">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--cyan">NO MYSTERY HERE</span>
+          <h2 class="section-title">Questions</h2>
+        </div>
+
+        <div class="faq-list" data-faq-list>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+                id="faq-btn-1"
+              >
+                <span class="faq-index" aria-hidden="true">01</span>
+                <span class="faq-question">When is the book coming out?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>Soon! The final draft is being polished. Followers of our WhatsApp Channel will hear first.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-2"
+                id="faq-btn-2"
+              >
+                <span class="faq-index" aria-hidden="true">02</span>
+                <span class="faq-question">Can I buy it right now?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <p>Not yet. Right now it's a waitlist. Follow the channel and we'll tell you when it's time.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-3"
+                id="faq-btn-3"
+              >
+                <span class="faq-index" aria-hidden="true">03</span>
+                <span class="faq-question">Does following cost anything?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <p>Nope. Following the channel is free, and you're not buying anything by joining.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-4"
+                id="faq-btn-4"
+              >
+                <span class="faq-index" aria-hidden="true">04</span>
+                <span class="faq-question">What do I get in the WhatsApp Channel?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <p>Book updates, behind-the-scenes moments, AI tips and prompt ideas, the free sample, and thank-yous. It's announcements-only, so only the author posts.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-5"
+                id="faq-btn-5"
+              >
+                <span class="faq-index" aria-hidden="true">05</span>
+                <span class="faq-question">Will there be a free sample?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <p>Yes! We'll share it in the channel after the final draft is ready.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-6"
+                id="faq-btn-6"
+              >
+                <span class="faq-index" aria-hidden="true">06</span>
+                <span class="faq-question">Will it be print or ebook?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+              <div class="faq-panel-inner">
+                <p>Both formats are planned. Details will be shared in the channel.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-7"
+                id="faq-btn-7"
+              >
+                <span class="faq-index" aria-hidden="true">07</span>
+                <span class="faq-question">Do I need to know coding?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7">
+              <div class="faq-panel-inner">
+                <p>No. You don't need to know programming or buy expensive tools. Most exercises work with free versions.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-8"
+                id="faq-btn-8"
+              >
+                <span class="faq-index" aria-hidden="true">08</span>
+                <span class="faq-question">Is it only for teenagers?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8">
+              <div class="faq-panel-inner">
+                <p>It's written by a teen, for teens. Parents and teachers are welcome to follow along too.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-9"
+                id="faq-btn-9"
+              >
+                <span class="faq-index" aria-hidden="true">09</span>
+                <span class="faq-question">Who wrote it?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9">
+              <div class="faq-panel-inner">
+                <p>Lakshya Prashar, a Class 9 student who has built projects like TACTIX and BlessBoard with the help of AI.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FINAL CTA -->
+    <section id="final-cta" class="section section-final reveal">
+      <div class="video-bg-wrap" aria-hidden="true">
+        <div class="video-fallback video-fallback--final"></div>
+        <video
+          class="bg-video lazy-video"
+          muted
+          loop
+          playsinline
+          preload="none"
+        >
+          <source src="/assets/video/final-loop.mp4" type="video/mp4">
+        </video>
+        <div class="video-scrim video-scrim--final"></div>
+      </div>
+
+      <div class="container final-inner">
+        <span class="status-badge status-badge--final">COMING SOON</span>
+        <h2 class="final-title">Be early. Follow the channel.</h2>
+
+        <a
+          href="https://whatsapp.com/channel/0029Vb9begSBFLgRgBs3JA2M"
+          target="_blank"
+          rel="noopener"
+          class="cta-btn cta-btn--large magnetic-btn"
+        >
+          <span class="cta-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" focusable="false">
+              <path d="M12.04 2C6.51 2 2 6.46 2 11.95c0 1.97.58 3.88 1.67 5.51L2.54 22l4.66-1.21a10.07 10.07 0 0 0 4.84 1.24c5.53 0 10.04-4.46 10.04-9.95C22.08 6.46 17.57 2 12.04 2Zm5.83 14.08c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.64 2.02 1.13 1 2.08 1.31 2.38 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.35.07.13.07.75-.18 1.45Z"/>
+            </svg>
+          </span>
+          <span class="cta-copy">
+            <span class="cta-label">Follow on WhatsApp</span>
+            <span class="cta-sub">Join the pre-order waitlist</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <p class="footer-copy">© Lakshya Prashar. All rights reserved.</p>
+
+        <div class="footer-contact">
+          <span>Contact:</span>
+          <a href="mailto:prashar16lakshya@gmail.com" class="footer-email">prashar16lakshya@gmail.com</a>
+          <button type="button" class="copy-email-btn" data-copy-email="prashar16lakshya@gmail.com">
+            Copy
+          </button>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">
+        AI products change quickly. Always check each platform's official website and age rules before you sign up.
+      </p>
+    </div>
+  </footer>
+
+  <!-- STICKY BOTTOM BAR ON MOBILE -->
+  <div class="mobile-sticky-bar" aria-label="Join waitlist on WhatsApp">
+    <a
+      href="https://whatsapp.com/channel/0029Vb9begSBFLgRgBs3JA2M"
+      target="_blank"
+      rel="noopener"
+      class="cta-btn cta-btn--sticky"
+    >
+      <span class="cta-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" focusable="false">
+          <path d="M12.04 2C6.51 2 2 6.46 2 11.95c0 1.97.58 3.88 1.67 5.51L2.54 22l4.66-1.21a10.07 10.07 0 0 0 4.84 1.24c5.53 0 10.04-4.46 10.04-9.95C22.08 6.46 17.57 2 12.04 2Zm5.83 14.08c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.76 1.25 1.64 2.02 1.13 1 2.08 1.31 2.38 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.35.07.13.07.75-.18 1.45Z"/>
+        </svg>
+      </span>
+      <span class="cta-copy">
+        <span class="cta-label">Follow on WhatsApp</span>
+        <span class="cta-sub">Join the pre-order waitlist</span>
+      </span>
+    </a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
