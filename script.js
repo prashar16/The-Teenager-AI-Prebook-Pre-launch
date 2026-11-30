@@ -1,6 +1,13 @@
 (() => {
   'use strict';
 
+  /* ------------------------------------------------------------------------
+     Feature Flag: Where to get it (Amazon KDP launch link)
+     Set SHOW_WHERE_TO_GET = true and provide AMAZON_URL when ready to publish.
+     ------------------------------------------------------------------------ */
+  const SHOW_WHERE_TO_GET = false;
+  const AMAZON_URL = '';
+
   const root = document.documentElement;
   root.classList.add('js');
 
@@ -615,7 +622,75 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     11. Conditional "Where to get it" Section
+     ------------------------------------------------------------------------ */
+  function initWhereToGetIt() {
+    if (!SHOW_WHERE_TO_GET || !AMAZON_URL) return;
+
+    const faqSection = document.getElementById('faq');
+    const main = document.getElementById('main');
+    if (!main) return;
+
+    const section = document.createElement('section');
+    section.id = 'where-to-get-it';
+    section.className = 'section section-where';
+
+    const container = document.createElement('div');
+    container.className = 'container container--narrow';
+
+    const card = document.createElement('div');
+    card.className = 'where-card';
+
+    const heading = document.createElement('h2');
+    heading.className = 'section-title';
+    heading.textContent = 'Where to get it';
+
+    const link = document.createElement('a');
+    link.href = AMAZON_URL;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.className = 'cta-btn cta-btn--large magnetic-btn';
+
+    const copyWrap = document.createElement('span');
+    copyWrap.className = 'cta-copy';
+
+    const label = document.createElement('span');
+    label.className = 'cta-label';
+    label.textContent = 'Get it on Amazon';
+
+    copyWrap.appendChild(label);
+    link.appendChild(copyWrap);
+    card.appendChild(heading);
+    card.appendChild(link);
+    container.appendChild(card);
+    section.appendChild(container);
+
+    if (faqSection) {
+      main.insertBefore(section, faqSection);
+    } else {
+      main.appendChild(section);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     12. Beta Cover Image Fallback
+     ------------------------------------------------------------------------ */
+  function initBetaCoverFallback() {
+    const betaImg = document.querySelector('.beta-cover-img');
+    if (!betaImg) return;
+
+    const hideBroken = () => betaImg.classList.add('is-missing');
+    if (betaImg.complete && betaImg.naturalWidth === 0) {
+      hideBroken();
+      return;
+    }
+    betaImg.addEventListener('error', hideBroken, { once: true });
+  }
+
   /* Initialize */
+  initWhereToGetIt();
+  initBetaCoverFallback();
   initHeroHeadline();
   initStickerParallax();
   initHeroCanvas();
